@@ -4,15 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Imprime e Brinca — Atividades para imprimir em casa</title>
-<meta name="description" content="Desenhos para colorir, atividades escolares e simulados em PDF para baixar e imprimir em casa.">
+<meta name="description" content="Educação e infantil: ebook ENADE, desenhos para colorir, atividades e simulados em PDF para baixar e imprimir em casa.">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff7ed;color:#1f2937}
 header{background:linear-gradient(135deg,#f97316,#facc15);color:#fff;text-align:center;padding:48px 20px 40px}
 header h1{font-size:2.4rem;line-height:1.1}
 header p{margin-top:10px;font-size:1.1rem}
-main{max-width:960px;margin:0 auto;padding:32px 20px 60px}
-h2{margin:28px 0 16px;font-size:1.5rem}
+nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:18px 20px 0}
+nav a{background:#fff;color:#ea580c;font-weight:700;text-decoration:none;padding:10px 18px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+main{max-width:960px;margin:0 auto;padding:20px 20px 60px}
+h2{margin:32px 0 16px;font-size:1.5rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
 .card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.08);display:flex;flex-direction:column}
 .card .capa{height:180px;display:flex;align-items:center;justify-content:center;font-size:5rem;background:#ffedd5}
@@ -29,10 +31,27 @@ footer{text-align:center;color:#6b7280;padding:24px;font-size:.9rem}
 <body>
 <header>
 <h1>🖨️ Imprime e Brinca</h1>
-<p>Atividades, desenhos para colorir e simulados em PDF<br>para baixar e imprimir em casa</p>
+<p>Educação e infantil em PDF<br>para baixar e imprimir em casa</p>
 </header>
+<nav>
+<a href="#educacao">📚 Educação</a>
+<a href="#infantil">🎨 Infantil</a>
+</nav>
 <main>
-<h2>🎨 Livros de colorir</h2>
+<h2 id="educacao">📚 Educação</h2>
+<div class="grid">
+<div class="card">
+<div class="capa">🎓</div>
+<div class="corpo">
+<span class="selo">Ebook em PDF</span>
+<h3>Ebook ENADE</h3>
+<p>Material de estudo para o ENADE em PDF. Baixe e estude de onde estiver.</p>
+<a class="btn" href="#" id="comprar-enade">Comprar agora</a>
+</div>
+</div>
+</div>
+
+<h2 id="infantil">🎨 Infantil</h2>
 <div class="grid">
 <div class="card">
 <div class="capa">🦕</div>
@@ -44,16 +63,6 @@ footer{text-align:center;color:#6b7280;padding:24px;font-size:.9rem}
 <a class="btn" href="#" id="comprar-dinossauros">Comprar agora</a>
 </div>
 </div>
-</div>
-
-<h2>📚 Atividades escolares</h2>
-<div class="grid">
-<div class="card"><div class="capa">✏️</div><div class="corpo"><h3>Em breve</h3><p>Atividades de português, matemática e mais matérias para imprimir.</p></div></div>
-</div>
-
-<h2>📝 Simulados</h2>
-<div class="grid">
-<div class="card"><div class="capa">🚗</div><div class="corpo"><h3>Em breve</h3><p>Simulados para treinar e imprimir, incluindo placas de trânsito.</p></div></div>
 </div>
 </main>
 <footer>Imprime e Brinca — feito para imprimir e se divertir 🧡</footer>
