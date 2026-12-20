@@ -53,17 +53,19 @@ main{max-width:1020px;margin:0 auto;padding:16px 20px 70px}
 .como h4{font-family:'Baloo 2',cursive;margin:8px 0 4px;font-size:1.1rem}
 .como p{color:var(--suave);font-weight:600;font-size:.95rem}
 footer{text-align:center;color:var(--suave);font-weight:600;padding:30px 20px 44px}
+.secao[id]{display:none}.secao[id].aberta{display:block}nav a.ativa{background:var(--laranja);color:#fff}
 </style>
 </head>
 <body>
 <header>
 <div class="logo">🖨️</div>
 <h1>Imprime e Brinca</h1>
-<p>Educação e desenhos para colorir em PDF, para baixar e imprimir em casa</p>
+<p>Seu site de conteúdo</p>
 </header>
 <nav>
 <a href="#educacao">📚 Educação</a>
 <a href="#colorir">🎨 Colorir</a>
+<a href="#detran">🚗 Detran</a>
 </nav>
 <main>
 
@@ -95,6 +97,15 @@ footer{text-align:center;color:var(--suave);font-weight:600;padding:30px 20px 44
 </div>
 </section>
 
+
+<section class="secao" id="detran">
+<div class="secao-cab"><div class="icone">🚗</div><div><h2>Detran</h2><p>Simulados de placas para imprimir e treinar</p></div></div>
+<div class="grid">
+<div class="card"><div class="capa c6">⚠️</div><div class="corpo"><span class="selo">PDF para impressão</span><h3>Simulado Placas de Advertência</h3><p>30 placas de advertência para você marcar a resposta certa, com gabarito no final.</p><div class="linha"><span class="preco">R$ 5,99</span><a class="btn" href="#" id="comprar-advertencia">Comprar</a></div></div></div>
+<div class="card"><div class="capa c5">🛑</div><div class="corpo"><span class="selo">PDF para impressão</span><h3>Simulado Placas de Regulamentação</h3><p>30 placas de regulamentação para você marcar a resposta certa, com gabarito no final.</p><div class="linha"><span class="preco">R$ 5,99</span><a class="btn" href="#" id="comprar-regulamentacao">Comprar</a></div></div></div>
+</div>
+</section>
+
 <section class="secao">
 <div class="como">
 <div><div class="passo">🛒</div><h4>1. Escolha e pague</h4><p>Pague no Pix ou cartão, rapidinho.</p></div>
@@ -105,5 +116,14 @@ footer{text-align:center;color:var(--suave);font-weight:600;padding:30px 20px 44
 
 </main>
 <footer>Imprime e Brinca 🧡 feito para imprimir e se divertir</footer>
+<script>
+const links=document.querySelectorAll('nav a');
+function abrir(id){
+  document.querySelectorAll('.secao[id]').forEach(s=>s.classList.toggle('aberta',s.id===id));
+  links.forEach(a=>a.classList.toggle('ativa',a.getAttribute('href')==='#'+id));
+}
+links.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();abrir(a.getAttribute('href').slice(1));}));
+if(location.hash) abrir(location.hash.slice(1));
+</script>
 </body>
 </html>
